@@ -17,12 +17,12 @@ const isDevelopment = ENVIRONMENT === 'development';
 
 // Switch automatique entre local et prod
 // LOCAL (dev) : backend sur ton PC, joignable depuis le telephone sur le meme Wi-Fi
-// PROD (APK) : backend sur Railway
+// PROD (APK) : backend auto-heberge (https://gamenews.duckdns.org)
 const API_BASE_URL = getEnvVar(
   'API_BASE_URL',
   isDevelopment
     ? 'http://localhost:5000/api'
-    : 'https://gamenews.up.railway.app/api',
+    : 'https://gamenews.duckdns.org/api',
 );
 
 const STEAM_MEDIA_CDN = getEnvVar(

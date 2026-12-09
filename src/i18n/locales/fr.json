@@ -295,7 +295,7 @@
         ]
       },
       "privacy": {
-        "updatedAt": "2026-05-26T12:00:00.000Z",
+        "updatedAt": "2026-12-09T12:00:00.000Z",
         "sections": [
           {
             "title": "1. Responsable du traitement",
@@ -311,7 +311,7 @@
           },
           {
             "title": "4. Destinataires, sous-traitants et transferts",
-            "content": "Les données sont hébergées et traitées sur l'infrastructure de l'éditeur et de ses prestataires techniques : Railway (Railway Corp.) pour l'hébergement de l'API backend (serveurs principalement aux États-Unis, transferts encadrés par les garanties RGPD) ; MongoDB Atlas (MongoDB, Inc.) pour la base de données managée (serveurs en Europe) ; Google Firebase Cloud Messaging (Google LLC) pour l'envoi des notifications push (transferts encadrés par les clauses contractuelles types de la Commission européenne) ; Sentry (Functional Software, Inc.) pour le monitoring d'erreurs et de performance, qui reçoit le SteamID concerné par un événement et des informations techniques de contexte (version, plateforme, type d'erreur), serveurs en Allemagne (eu.sentry.io) ; les API officielles Steam / Valve Corporation pour la récupération des informations Steam publiques ; SteamGridDB pour la récupération d'illustrations de jeux (aucune donnée utilisateur transmise). Aucune autre catégorie de destinataire n'est prévue ; le cas échéant, d'autres sous-traitants pourraient intervenir uniquement sur instruction du responsable du traitement. Aucune vente de données et aucun profilage publicitaire n'est réalisé."
+            "content": "Les données sont hébergées et traitées sur l'infrastructure de l'éditeur et de ses prestataires techniques : un serveur exploité par l'éditeur et situé en France pour l'hébergement de l'API backend (aucun transfert hors Union européenne pour cet hébergement) ; MongoDB Atlas (MongoDB, Inc.) pour la base de données managée (serveurs en Europe) ; Google Firebase Cloud Messaging (Google LLC) pour l'envoi des notifications push (transferts encadrés par les clauses contractuelles types de la Commission européenne) ; Sentry (Functional Software, Inc.) pour le monitoring d'erreurs et de performance, qui reçoit le SteamID concerné par un événement et des informations techniques de contexte (version, plateforme, type d'erreur), serveurs en Allemagne (eu.sentry.io) ; les API officielles Steam / Valve Corporation pour la récupération des informations Steam publiques ; SteamGridDB pour la récupération d'illustrations de jeux (aucune donnée utilisateur transmise). Aucune autre catégorie de destinataire n'est prévue ; le cas échéant, d'autres sous-traitants pourraient intervenir uniquement sur instruction du responsable du traitement. Aucune vente de données et aucun profilage publicitaire n'est réalisé."
           },
           {
             "title": "5. Durées de conservation",
