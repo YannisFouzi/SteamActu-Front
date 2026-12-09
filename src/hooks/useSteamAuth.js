@@ -452,6 +452,13 @@ export const useSteamAuth = () => {
         enableUrlBarHiding: true,
         enableDefaultShare: false,
         forceCloseOnRedirection: true,
+        // Indispensable pour Steam Guard : sans cette option, la librairie
+        // ajoute FLAG_ACTIVITY_NO_HISTORY au Custom Tab, qu'Android detruit
+        // des que l'user bascule vers l'app Steam pour approuver. La page de
+        // login (qui attend l'approbation) est alors perdue et l'user boucle
+        // sur l'ecran de connexion. Avec showInRecents, l'onglet survit a
+        // l'aller-retour et termine la connexion tout seul.
+        showInRecents: true,
         ephemeralWebSession: false,
       },
     );
